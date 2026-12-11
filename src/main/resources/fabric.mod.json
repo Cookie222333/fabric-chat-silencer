@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "fabric-chat-silencer",
+  "version": "${version}",
+  "name": "Fabric Chat Silencer",
+  "description": "取消子服玩家聊天广播，把聊天统一显示交给 Velocity 代理端",
+  "authors": ["Cookie222333"],
+  "contact": {
+    "homepage": "https://github.com/Cookie222333/fabric-chat-silencer",
+    "sources": "https://github.com/Cookie222333/fabric-chat-silencer"
+  },
+  "license": "MIT",
+  "environment": "server",
+  "entrypoints": {
+    "main": ["cn.velochat.silencer.ChatSilencerMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": ">=26.1 <26.5",
+    "fabric-api": "*",
+    "java": ">=25"
+  },
+  "recommends": {}
+}
