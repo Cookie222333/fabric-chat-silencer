@@ -1,6 +1,6 @@
 # Fabric Chat Silencer
 
-一个极简的 Minecraft Fabric 服务端模组，用于拦截并取消子服的原版玩家聊天广播，把跨服聊天统一显示交给 Velocity 代理端插件 [VelocityChatBridge](https://github.com/Cookie222333/VelocityChatBridge) 处理（需在代理端配置 `backend-chat: "silent"`）。
+一个极简的 Minecraft Fabric 服务端模组，用于拦截并取消子服的原版玩家聊天广播，把跨服聊天统一显示交给 Velocity 代理端插件 [VelocityChatBridge](https://github.com/Cookie222333/VelocityChatBridge) 处理（需在代理端配置 `backend-chat: "silent"`）。若网络中同时包含 Paper / Purpur / Folia 子服，可搭配 [PaperChatSilencer](https://github.com/Cookie222333/PaperChatSilencer) 使用。
 
 ## 兼容版本
 
